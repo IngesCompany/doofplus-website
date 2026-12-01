@@ -12,6 +12,13 @@ const IS_LOCAL = ['localhost', '127.0.0.1'].includes(window.location.hostname);
 export const WEB_APP_URL = IS_LOCAL ? 'http://localhost:4200' : 'https://doofplus-webapp.web.app';
 
 /**
+ * Swagger UI of the DoofPlus RESTful API, linked from the Developers column of the footer.
+ */
+export const API_DOCS_URL = IS_LOCAL
+  ? 'http://localhost:8080/swagger-ui/index.html'
+  : 'https://doofplus-platform.onrender.com/swagger-ui/index.html';
+
+/**
  * Embed URLs of the videos (e.g. https://www.youtube.com/embed/<id>).
  * Paste each URL when the video is published on YouTube.
  */
