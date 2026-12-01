@@ -43,4 +43,4 @@
 
 /* Footer: brand 4 columns, four link groups of 2 columns */
 .footer-grid > * { grid-column: span 2; }
-.footer-grid > :first-child { grid-column: span 4; }
+.footer-grid > :first-child { grid-column: span 2; }
