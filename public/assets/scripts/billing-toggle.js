@@ -26,6 +26,7 @@ export function initializeBillingToggle() {
         document.querySelectorAll('[data-note-monthly]').forEach(note => {
             note.textContent = i18n.t(monthly ? note.dataset.noteMonthly : note.dataset.noteAnnual);
         });
+        document.dispatchEvent(new CustomEvent('billingchange', { detail: billing }));
     };
 
     buttons.forEach(button => {
