@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-01
+### Added
+- Plans: a "Choose" button on each plan opens the registration of the Web Application with that plan and the billing cycle chosen in the toggle (monthly or annual).
+- Footer: Developers column with the documentation of the RESTful API (Swagger UI) and its repository.
+
 ## [2.3.0] - 2026-11-15
 ### Added
 - About-the-Product and About-the-Team videos in their players (US49).
