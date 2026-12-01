@@ -152,7 +152,9 @@
     "enterprise_f2": "Unlimited IoT devices and users",
     "enterprise_f3": "Multi-site management",
     "enterprise_f4": "Advanced KPI analytics",
-    "note": "Prices in US dollars; taxes not included. The plan is chosen when the laboratory is registered in the Web Application, and it can be changed or cancelled before the renewal date."
+    "note": "Prices in US dollars; taxes not included. The plan is chosen when the laboratory is registered in the Web Application, and it can be changed or cancelled before the renewal date.",
+    "standard_cta": "Choose Standard Lab",
+    "enterprise_cta": "Choose Enterprise"
   },
   "testimonials": {
     "overline": "Testimonials",
@@ -230,7 +232,10 @@
     "terms": "Terms of Service",
     "privacy": "Privacy Policy",
     "copyright": "Copyright © 2026 IngesCompany. All rights reserved.",
-    "social": "Social Media"
+    "social": "Social Media",
+    "developers": "Developers",
+    "api_docs": "API documentation (Swagger)",
+    "api_source": "RESTful API on GitHub"
   },
   "legal": {
     "overline": "Legal",
