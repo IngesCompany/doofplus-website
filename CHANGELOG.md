@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [2.4.0] - 2026-12-01
 ### Added
 - Plans: a "Choose" button on each plan opens the registration of the Web Application with that plan and the billing cycle chosen in the toggle (monthly or annual).
 - Footer: Developers column with the documentation of the RESTful API (Swagger UI) and its repository.
