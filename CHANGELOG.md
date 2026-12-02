@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.4.1] - 2026-12-01
+### Fixed
+- The Developers column of the footer links to the Swagger UI of the RESTful API deployed at `doofplus-platform-api.onrender.com`; the previous URL no longer answers.
+
 ## [2.4.0] - 2026-12-01
 ### Added
 - Plans: a "Choose" button on each plan opens the registration of the Web Application with that plan and the billing cycle chosen in the toggle (monthly or annual).
