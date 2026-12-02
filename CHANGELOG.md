@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.4.2] - 2026-12-01
+### Fixed
+- The segment buttons, the sign-in link and the plan buttons open the Web Application at `https://doofplus-webapp-open.web.app`, where version 3.0.0 is deployed.
+
 ## [2.4.1] - 2026-12-01
 ### Fixed
 - The Developers column of the footer links to the Swagger UI of the RESTful API deployed at `doofplus-platform-api.onrender.com`; the previous URL no longer answers.

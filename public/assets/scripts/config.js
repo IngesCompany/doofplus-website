@@ -9,7 +9,7 @@ const IS_LOCAL = ['localhost', '127.0.0.1'].includes(window.location.hostname);
  * Base URL of the DoofPlus Web Application: the local development server (ng serve)
  * while working locally, and the version published on Firebase Hosting otherwise.
  */
-export const WEB_APP_URL = IS_LOCAL ? 'http://localhost:4200' : 'https://doofplus-webapp.web.app';
+export const WEB_APP_URL = IS_LOCAL ? 'http://localhost:4200' : 'https://doofplus-webapp-open.web.app';
 
 /**
  * Swagger UI of the DoofPlus RESTful API, linked from the Developers column of the footer.
