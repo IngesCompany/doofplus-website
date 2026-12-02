@@ -16,7 +16,7 @@ export const WEB_APP_URL = IS_LOCAL ? 'http://localhost:4200' : 'https://doofplu
  */
 export const API_DOCS_URL = IS_LOCAL
   ? 'http://localhost:8080/swagger-ui/index.html'
-  : 'https://doofplus-platform.onrender.com/swagger-ui/index.html';
+  : 'https://doofplus-platform-api.onrender.com/swagger-ui/index.html';
 
 /**
  * Embed URLs of the videos (e.g. https://www.youtube.com/embed/<id>).
