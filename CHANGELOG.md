@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.0.0] - 2026-12-04
+Final release of the website for the TB2 delivery; the version follows the one required for the final deliverable.
+### Added
+- Andre Quispe in the team section, with his photo and profile in English and Spanish; the former members stay in the section.
+
 ## [2.4.2] - 2026-12-01
 ### Fixed
 - The segment buttons, the sign-in link and the plan buttons open the Web Application at `https://doofplus-webapp-open.web.app`, where version 3.0.0 is deployed.
