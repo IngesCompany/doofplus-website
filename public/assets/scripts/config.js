@@ -23,7 +23,7 @@ export const API_DOCS_URL = IS_LOCAL
  * Paste each URL when the video is published on YouTube.
  */
 export const VIDEO_URLS = {
-  product: 'https://www.youtube.com/embed/saSnknxFqKw',
+  product: 'https://www.youtube.com/embed/ZBsDJufbISs',
   team: 'https://www.youtube.com/embed/nV68QZIrHSg'
 };
 
