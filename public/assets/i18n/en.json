@@ -150,8 +150,6 @@
     "enterprise_note_annual": "Billed annually · equivalent to US$499 per month",
     "enterprise_f1": "All Standard Lab features",
     "enterprise_f2": "Unlimited IoT devices and users",
-    "enterprise_f3": "Multi-site management",
-    "enterprise_f4": "Advanced KPI analytics",
     "note": "Prices in US dollars; taxes not included. The plan is chosen when the laboratory is registered in the Web Application, and it can be changed or cancelled before the renewal date.",
     "standard_cta": "Choose Standard Lab",
     "enterprise_cta": "Choose Enterprise"
