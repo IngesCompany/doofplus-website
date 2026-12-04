@@ -24,7 +24,7 @@ export const API_DOCS_URL = IS_LOCAL
  */
 export const VIDEO_URLS = {
   product: 'https://www.youtube.com/embed/saSnknxFqKw',
-  team: 'https://www.youtube.com/embed/U-Wlk2l3wbA'
+  team: 'https://www.youtube.com/embed/nV68QZIrHSg'
 };
 
 /** Web Application routes opened by the sign-in link and the call to action buttons (US48). */
