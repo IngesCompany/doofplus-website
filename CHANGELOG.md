@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.0.1] - 2026-12-04
+### Removed
+- Enterprise plan: the "Multi-site management" and "Advanced KPI analytics" features, which the product does not offer; the plan keeps all the Standard Lab features and unlimited IoT devices and users.
+
 ## [4.0.0] - 2026-12-04
 Final release of the website for the TB2 delivery; the version follows the one required for the final deliverable.
 ### Added
