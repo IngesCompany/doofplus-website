@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.0.3] - 2026-12-04
+### Fixed
+- About the product: the player shows the final About-the-Product video of Sprint 4, with its duration (1:56), its chapters and a subtitle that describes it.
+- The deployment to GitHub Pages builds the site in one job and deploys it in another, so the deploy step finds the uploaded artifact.
+
 ## [4.0.2] - 2026-12-04
 ### Fixed
 - Our Team: the player and the YouTube link show the final About-the-Team video of Sprint 4, with the testimonies of the five members.
