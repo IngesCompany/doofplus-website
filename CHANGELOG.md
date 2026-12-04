@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.0.2] - 2026-12-04
+### Fixed
+- Our Team: the player and the YouTube link show the final About-the-Team video of Sprint 4, with the testimonies of the five members.
+
 ## [4.0.1] - 2026-12-04
 ### Removed
 - Enterprise plan: the "Multi-site management" and "Advanced KPI analytics" features, which the product does not offer; the plan keeps all the Standard Lab features and unlimited IoT devices and users.
